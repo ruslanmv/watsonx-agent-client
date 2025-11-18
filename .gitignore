@@ -1,12 +1,13 @@
+# Backup and trash
 /backup
-# Byte-compiled / optimized / DLL files
+/trash
+
+# Python
 __pycache__/
 *.py[cod]
 *$py.class
-# C extensions
-*copy.py
-# C extensions
 *.so
+*copy.py
 
 # Virtual environments
 env/
@@ -15,26 +16,45 @@ ENV/
 env.bak/
 .venv/
 .venv_*
-# Jupyter Notebook checkpoints
-.ipynb_checkpoints
 
-# VSCode settings
+# IDEs
 .vscode/
-
-# PyCharm settings
 .idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
 
-# Test coverage reports
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Testing and Coverage
 htmlcov/
 .tox/
 .nox/
 .coverage
+.coverage.*
 coverage.xml
 *.cover
 .cache
 nosetests.xml
 pytest_cache/
 .pytest_cache/
+
+# Type Checking
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+
+# Linting
+.ruff_cache/
 
 # Distribution / packaging
 .Python
@@ -52,34 +72,56 @@ var/
 *.egg-info/
 .installed.cfg
 *.egg
+wheels/
+pip-wheel-metadata/
 
-# Streamlit cache and log files
-.streamlit/
-
-# Local environment config
+# Environment variables
 .env
 .env.*
+.env.local
 
-# Log and data files
+# Streamlit
+.streamlit/
+
+# Logs and databases
 *.log
 *.csv
 *.sqlite3
+*.sqlite
 *.db
 
-# macOS files
+# OS-specific
 .DS_Store
-
-# Output files
-*.out
-*.tmp
-
-# System-specific
 Thumbs.db
 ehthumbs.db
 Desktop.ini
 
-# LLM artifacts (optional)
+# Temporary files
+*.out
+*.tmp
+*.temp
+.temp/
+tmp/
+
+# LLM artifacts
 output/
 inference_results/
 generated_agents/
-/trash
+
+# Documentation builds
+docs/_build/
+site/
+
+# Models and weights
+*.pkl
+*.model
+*.weights
+*.h5
+*.pt
+*.pth
+
+# Pre-commit
+.pre-commit-config.yaml
+
+# UV lock file
+uv.lock
